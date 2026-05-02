@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Local environment
+.env
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local vector stores
+chroma_db_travel/
+chroma_db_travel_debug/
